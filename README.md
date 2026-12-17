@@ -55,6 +55,10 @@ curl "http://127.0.0.1:8000/search?query=funding%20ask&top_k=3"
 .venv/bin/pytest -v
 ```
 
+## output
+<img width="1097" height="174" alt="Screenshot 2026-12-17 at 1 43 20 PM" src="https://github.com/user-attachments/assets/78ae90f0-ad4d-40cb-94cc-246ea2e6e2be" />
+<img width="1097" height="869" alt="Screenshot 2026-12-17 at 1 43 08 PM" src="https://github.com/user-attachments/assets/24e3ed21-8045-48d8-8e92-07fd89b19a0a" />
+
 ## Notes for Future Improvements
 
 - Add OCR / vision-based slide parsing to capture metrics embedded inside charts, tables, and image-only PDF slides.
