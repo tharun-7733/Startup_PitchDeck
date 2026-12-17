@@ -54,3 +54,10 @@ curl "http://127.0.0.1:8000/search?query=funding%20ask&top_k=3"
 ```bash
 .venv/bin/pytest -v
 ```
+
+## Notes for Future Improvements
+
+- Add OCR / vision-based slide parsing to capture metrics embedded inside charts, tables, and image-only PDF slides.
+- Pair FAISS retrieval with a small structured LLM or NER pass for complex phrasing, multi-currency normalization, and nuanced timeframes.
+- Scope FAISS indexes by deck/session ID with persistent storage instead of a single in-memory `_LAST_STORE` global for concurrent FastAPI requests.
+
